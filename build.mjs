@@ -5,8 +5,8 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 
 const require = createRequire(import.meta.url);
-const esbuild = require('/opt/npm-tools/node_modules/esbuild');
-const sharp = require('/home/claude/.npm-global/lib/node_modules/sharp');
+const esbuild = require('esbuild');
+const sharp = require('sharp');
 
 const root = path.dirname(new URL(import.meta.url).pathname);
 const dist = path.join(root, 'dist');
@@ -23,7 +23,6 @@ await esbuild.build({
   outfile: path.join(dist, 'app.js'),
   define: { 'process.env.NODE_ENV': '"production"' },
   loader: { '.json': 'json' },
-  nodePaths: ['/home/claude/.npm-global/lib/node_modules'],
   legalComments: 'none',
   logLevel: 'info',
 });
