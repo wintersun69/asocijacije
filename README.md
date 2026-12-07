@@ -16,5 +16,6 @@ Service worker (offline režim) radi samo preko HTTPS-a ili na `localhost`.
 - `src/audio.js` – zvukovi (Web Audio API)
 - `src/styles.css` – stilovi
 - `src/data.json` – 28 kategorija / 2.798 pojmova (spojeno iz paket1–6.json)
-- `public/` – index.html, manifest, service worker
+- `public/` – index.html, manifest, service worker i PNG ikonice (192, 512, maskable 512, apple-touch, favicon)
+- `scripts/generate-icons.mjs` – ponovo generiše PNG ikonice u `public/`; pokreće se sa `npm run icons`
 - `build.mjs` – build (esbuild); pokreće se sa `node build.mjs`
